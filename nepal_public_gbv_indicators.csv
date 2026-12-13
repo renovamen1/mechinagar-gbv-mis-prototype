@@ -1,0 +1,15 @@
+Dataset,Category,Subgroup,Value,Unit,Source
+Nepal_Police_2025,Incident_Type,Domestic Violence,16510.0,Cases,Nepal Police Annual GBV Fact Sheet (2025)
+Nepal_Police_2025,Incident_Type,Rape / Sexual Assault,2610.0,Cases,Nepal Police Annual GBV Fact Sheet (2025)
+Nepal_Police_2025,Incident_Type,Attempted Rape & Child Sexual Abuse,945.0,Cases,Nepal Police Annual GBV Fact Sheet (2025)
+Nepal_Police_2025,Incident_Type,Polygamy / Child Marriage,780.0,Cases,Nepal Police Annual GBV Fact Sheet (2025)
+Nepal_Police_2025,Incident_Type,"Other GBV (Dowry, Witchcraft, Trafficking)",620.0,Cases,Nepal Police Annual GBV Fact Sheet (2025)
+NDHS_2022,Prevalence,Lifetime Physical or Sexual Violence,23.8,Percent,NDHS 2022 (MoHP / New ERA / ICF)
+NDHS_2022,Prevalence,Physical Violence (Since Age 15),22.7,Percent,NDHS 2022 (MoHP / New ERA / ICF)
+NDHS_2022,Prevalence,Sexual Violence (Lifetime),7.5,Percent,NDHS 2022 (MoHP / New ERA / ICF)
+NDHS_2022,Help_Seeking,Never Sought Help or Told Anyone,61.3,Percent,NDHS 2022 (MoHP / New ERA / ICF)
+NDHS_2022,Help_Seeking,Sought Help to Stop Violence,28.4,Percent,NDHS 2022 (MoHP / New ERA / ICF)
+OCMC_Trends,Referral_Source,Nepal Police (WCSC),48.0,Percent,Provincial Hospital OCMC Studies
+OCMC_Trends,Referral_Source,Self / Family Walk-in,26.0,Percent,Provincial Hospital OCMC Studies
+OCMC_Trends,Referral_Source,Safe House / NGO / Local Gov,17.0,Percent,Provincial Hospital OCMC Studies
+OCMC_Trends,Referral_Source,Health Facility / Other,9.0,Percent,Provincial Hospital OCMC Studies
