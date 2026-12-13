@@ -1,0 +1,13 @@
+case_id,incident_date,ward_no,survivor_name,survivor_phone,age_group,incident_type,survivor_consent,service_provider,referral_status
+MECH-2026-001,2026-11-02,ward_6,Sita K.,9800000001,25_44,physical_assault,yes,ocmc,completed
+MECH-2026-002,2026-11-05,ward_10,Gita M.,9800000002,18_24,psychological_abuse,yes,legal_aid,pending
+MECH-2026-003,2026-11-08,ward_6,Rita B.,9800000003,under_18,sexual_assault,yes,police,completed
+MECH-2026-004,2026-11-11,ward_1,Maya T.,9800000004,25_44,denial_of_resources,no,,
+MECH-2026-005,2026-11-14,ward_15,Bina R.,9800000005,45_plus,physical_assault,yes,safe_house,completed
+MECH-2026-003,2026-11-08,ward_6,Rita B.,9800000003,under_18,sexual_assault,yes,police,completed
+MECH-2026-006,2027-01-15,ward_8,Nita S.,9800000006,18_24,forced_marriage,yes,police,pending
+MECH-2026-007,2026-11-20,,Asha P.,9800000007,25_44,rape,yes,ocmc,completed
+MECH-2026-008,2026-11-22,ward_12,Puja D.,9800000008,18_24,psychological_abuse,yes,safe_house,completed
+MECH-2026-009,2026-11-25,ward_4,Kala G.,9800000009,25_44,physical_assault,yes,ocmc,pending
+MECH-2026-010,2026-11-28,ward_10,Rama L.,9800000010,under_18,forced_marriage,yes,legal_aid,completed
+MECH-2026-011,2026-12-01,ward_2,Tara N.,9800000011,25_44,denial_of_resources,yes,legal_aid,declined
