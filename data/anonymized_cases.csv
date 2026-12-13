@@ -1,0 +1,9 @@
+anon_case_id,incident_date,ward_no,age_group,incident_type,survivor_consent,service_provider,referral_status
+MECH-ANON-F43E092B,2026-11-02,ward_6,25_44,physical_assault,yes,ocmc,completed
+MECH-ANON-58DAB623,2026-11-05,ward_10,18_24,psychological_abuse,yes,legal_aid,pending
+MECH-ANON-36499463,2026-11-08,ward_6,under_18,sexual_assault,yes,police,completed
+MECH-ANON-D17CCE60,2026-11-14,ward_15,45_plus,physical_assault,yes,safe_house,completed
+MECH-ANON-8C697C52,2026-11-22,ward_12,18_24,psychological_abuse,yes,safe_house,completed
+MECH-ANON-B62FF311,2026-11-25,ward_4,25_44,physical_assault,yes,ocmc,pending
+MECH-ANON-303456F6,2026-11-28,ward_10,under_18,forced_marriage,yes,legal_aid,completed
+MECH-ANON-7E9DFADD,2026-12-01,ward_2,25_44,denial_of_resources,yes,legal_aid,declined

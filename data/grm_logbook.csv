@@ -1,0 +1,5 @@
+Complaint_ID,Date_Logged,Category (E&S / SEA-SH / Service),Confidentiality_Flag,Resolution_Status,Date_Resolved,Turnaround_Days
+GRM-2026-001,2026-11-04,Service,No,Resolved,2026-11-09,5
+GRM-2026-002,2026-11-12,SEA-SH,Yes (Restricted),Escalated to PIU,,Open
+GRM-2026-003,2026-11-19,E&S,No,Resolved,2026-11-24,5
+GRM-2026-004,2026-12-02,Service,No,In Progress,,Open
