@@ -9,13 +9,10 @@ An end-to-end Management Information System (MIS) prototype and public data anal
 ## Project Architecture
 
 ### 1. Operational MIS Prototype (Synthetic Data)
-Demonstrates daily data-entry governance, privacy-by-design anonymization, and monthly SIMS synchronization:
-* **KoboToolbox XLSForm (`01_build_xlsform.py` → `mechinagar_gbv_intake_xlsform.xlsx`):** 10-field municipal intake form aligned with the 6 core GBVIMS incident types (*Rape, Sexual Assault, Physical Assault, Forced Marriage, Denial of Resources, Psychological Abuse*), Mechinagar Wards 1–15, informed consent skip logic, and date constraints.
-* **Validation, Anonymization & SIMS Sync (`02_gbv_mis_pipeline.py` → `SIMS_Ready_Monthly_Summary.xlsx`):**
-  * **Automated Data Quality Audit (`Data_Quality_Audit_Log`):** Quarantines records with missing required fields, duplicate Case IDs, invalid/future incident dates, or missing survivor consent.
-  * **PII Stripping & Hashing (`Anonymized_Clean_Cases`):** Drops all personally identifiable fields (`survivor_name`, `survivor_phone`) and replaces raw Case IDs with salted SHA-256 hashes (`MECH-ANON-XXXXXXXX`).
-  * **SIMS-Ready Aggregations:** Outputs non-identifiable summary tables by Ward, GBVIMS Incident Type, and Referral Pathway (`OCMC`, `Safe House`, `Nepal Police WCSC`, `Legal Aid`).
-  * **Operational Trackers:** Includes a structured **GRM Logbook** (with automated turnaround-day formulas and SEA-SH confidentiality flags) and an **IT & Training Log** (PIU device inventory, bug escalation, and frontline MIS training attendance).
+
+* **KoboToolbox Intake (`01_build_xlsform.py`):** 10-field XLSForm covering the 6 core GBVIMS incident types, Mechinagar Wards 1–15, date constraints, and consent skip logic.
+* **QA Audit & Anonymization (`02_gbv_mis_pipeline.py`):** Quarantines missing fields, duplicates, invalid dates, and unconsented entries; strips PII and hashes Case IDs (`SHA-256`).
+* **SIMS Sync & Operations (`SIMS_Ready_Monthly_Summary.xlsx`):** Generates non-identifiable summaries by ward, incident type, and referral pathway, alongside a **GRM Logbook** (with turnaround-day formulas and SEA-SH flags) and an **IT & Training Log**.
 
 ### 2. Public Nepal GBV Context Analysis (Verified Public Data)
 Structures aggregated national and provincial indicators (`03_build_public_nepal_gbv_data.py` → `nepal_public_gbv_indicators.csv`) and generates stakeholder-ready visuals (`04_generate_gbv_factsheet.py`):
